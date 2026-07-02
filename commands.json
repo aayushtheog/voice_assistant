@@ -1,0 +1,49 @@
+{
+  "commands": [
+    {
+      "keywords": ["open", "launch"],
+      "action": "open_app",
+      "examples": ["open notepad", "launch chrome", "open calculator"]
+    },
+    {
+      "keywords": ["search", "find", "look up"],
+      "action": "web_search",
+      "examples": ["search python tutorial", "find weather", "look up latest news"]
+    },
+    {
+      "keywords": ["time", "what time", "tell time"],
+      "action": "tell_time",
+      "examples": ["what time is it", "tell me the time", "current time"]
+    },
+    {
+      "keywords": ["date", "what date", "today"],
+      "action": "tell_date",
+      "examples": ["what is the date", "tell me today's date", "today"]
+    },
+    {
+      "keywords": ["weather"],
+      "action": "get_weather",
+      "examples": ["what is the weather", "weather today", "tell me the weather"]
+    },
+    {
+      "keywords": ["goodbye", "exit", "quit", "bye"],
+      "action": "exit_app",
+      "examples": ["goodbye", "exit", "quit assistant"]
+    },
+    {
+      "keywords": ["hello", "hi", "hey", "how are you", "what's up", "howdy"],
+      "action": "greet",
+      "examples": ["hello", "hi there", "hey assistant", "how are you"]
+    },
+    {
+      "keywords": ["your name", "who are you", "what is your name", "what's your name"],
+      "action": "tell_name",
+      "examples": ["what is your name", "who are you"]
+    },
+    {
+      "keywords": ["help", "command", "what can you do"],
+      "action": "show_commands",
+      "examples": ["help", "what can you do", "show commands"]
+    }
+  ]
+}
